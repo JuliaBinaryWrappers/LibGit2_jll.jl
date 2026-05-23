@@ -1,170 +1,170 @@
 [[LibGit2]]
 arch = "aarch64"
-git-tree-sha1 = "c0b093b5f616e2f9079ad35b1dec5d12d5393470"
+git-tree-sha1 = "33fb77167cca402b2be932d057cb78345e1fc3d0"
 os = "macos"
 
     [[LibGit2.download]]
-    sha256 = "ac90c6aed29d16fe1043b0799b32f85e70326301b98bb12482d7f9d32d9a5fec"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.aarch64-apple-darwin.tar.gz"
+    sha256 = "c059b213fa8528a1426626f81104b585471455db26c9ee0dd4f35815106e8a4d"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.aarch64-apple-darwin.tar.gz"
 [[LibGit2]]
 arch = "aarch64"
-git-tree-sha1 = "b2f3b86a09af035ff7dc24f9f3688c894135c251"
+git-tree-sha1 = "ea7360608c0eb26ef393bff767d05344d62b53ca"
 libc = "glibc"
 os = "linux"
 
     [[LibGit2.download]]
-    sha256 = "c62bb9a0584f049047401d52d55c0c9fe9a0e837906d7e9cf767d67331006043"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.aarch64-linux-gnu.tar.gz"
+    sha256 = "e8690b4f010a4cc69437a59617cf4bf499bedcdc8016d6b4ebb2adb718ef107c"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.aarch64-linux-gnu.tar.gz"
 [[LibGit2]]
 arch = "aarch64"
-git-tree-sha1 = "3d5035bfa22909e204df7c063cdf2de9571dd172"
+git-tree-sha1 = "9b59fc52351f4c3b5ecb11752542093c11e5e5f5"
 libc = "musl"
 os = "linux"
 
     [[LibGit2.download]]
-    sha256 = "adb865569de69affacecab3b3210dfede4ca40b7d1b15c4c31e08b8617362ca8"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.aarch64-linux-musl.tar.gz"
+    sha256 = "b57dc3dbb769d75fba58ac7e42d610f086cb0eb60a3ba9a3469102c8054590aa"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.aarch64-linux-musl.tar.gz"
 [[LibGit2]]
 arch = "aarch64"
-git-tree-sha1 = "8efe24dfe025e7fc6d93df4bf6c0ebbb0d4f9047"
+git-tree-sha1 = "f8f68d6f151e0d9f47749fe215b02a9fd19e7b70"
 os = "freebsd"
 
     [[LibGit2.download]]
-    sha256 = "e36aefa35d56f3e3deb4e74e99778f6c24c06a059ada0ffd6faa637bcaeec0ed"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "2e4698495e52fc540df0783f1b07f5536d10ad1623962ce95613db7570a77534"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.aarch64-unknown-freebsd.tar.gz"
 [[LibGit2]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "2398a4bcc9a3cb416f4068a623201984fc2e48d3"
+git-tree-sha1 = "f3256ca07cd9de219e75917f9df852d7f381f738"
 libc = "glibc"
 os = "linux"
 
     [[LibGit2.download]]
-    sha256 = "9b9e5b65535f3a77b1f600270d76b8dc9259b4d57170939727bcc43fc0bde41a"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "398bf92e43fc694520bffd9dfb1d3e5898f05d004787a284d40871677b3dada8"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.armv6l-linux-gnueabihf.tar.gz"
 [[LibGit2]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "41c133e00f8922ca93929db723f9a62c890c3309"
+git-tree-sha1 = "9303786ed9afa127413b5f622c1090b8530109ad"
 libc = "musl"
 os = "linux"
 
     [[LibGit2.download]]
-    sha256 = "b0ecf840869f7c578179473d4b6cc67b20f8243cd9ddc69586432afc4a2305d3"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "5356c1e45d1c66d14cf6eb8610e1c52f0101a6b8da34ae1a22e59b299869fd5d"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.armv6l-linux-musleabihf.tar.gz"
 [[LibGit2]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "63c7cdc8f32519d90dc879d31063b66b9e9b060c"
+git-tree-sha1 = "4ef61487764840a8a1f157c1da8272a2df254288"
 libc = "glibc"
 os = "linux"
 
     [[LibGit2.download]]
-    sha256 = "58b485293ea8c2bcb5afdb22896860fd4d7f70645c8fc22c119f68d7dfcffb8e"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "be952f168c40517150e09edb5d63780c918e524a421258ed7f685fbfe0734d85"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.armv7l-linux-gnueabihf.tar.gz"
 [[LibGit2]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "5f437277a241b0337cd3add37ed6a1c45d8f777d"
+git-tree-sha1 = "24807b02d60c01200ffd18c369540f3f83db6dd1"
 libc = "musl"
 os = "linux"
 
     [[LibGit2.download]]
-    sha256 = "22e96cc3b14286ba0034d2c3a2b912154fbb34ba5666a43113ed4ffdc229db8a"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "07de2707d33441fef013abc7f54630290400d0f37ddf5a7c38ba0c6ace782b4e"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.armv7l-linux-musleabihf.tar.gz"
 [[LibGit2]]
 arch = "i686"
-git-tree-sha1 = "ddb9faa4692d1eeba7c78bf17886782f821e6e2a"
+git-tree-sha1 = "03008ebc45f8d15b93b5d97b391d23b37c9556cf"
 libc = "glibc"
 os = "linux"
 
     [[LibGit2.download]]
-    sha256 = "ca2bdc8b7a31531bf09ee4a4570f8ed891a6e2a8e71f6d9e2f29e702596d7a72"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.i686-linux-gnu.tar.gz"
+    sha256 = "ad0cecac7f2b4c8f2e030e94aa1f94205a429f36b28b5e0a42808be763f09c84"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.i686-linux-gnu.tar.gz"
 [[LibGit2]]
 arch = "i686"
-git-tree-sha1 = "6d82edc45b4211e9c815bc3b09f0f0230860084e"
+git-tree-sha1 = "82eea7ce81b72a77494a9137eb929ebaabcf72c2"
 libc = "musl"
 os = "linux"
 
     [[LibGit2.download]]
-    sha256 = "ade3739d4eaade5c5c63cc549971dbede653f9e6fb3954cc77624da9ab506854"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.i686-linux-musl.tar.gz"
+    sha256 = "840f48885fd523c73a93f174f9868a705886da29741e6fef2603de0e7ae4e459"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.i686-linux-musl.tar.gz"
 [[LibGit2]]
 arch = "i686"
-git-tree-sha1 = "98353fdb2e5bdf425aba8e83968b5467038e1556"
+git-tree-sha1 = "d092faef8b3c382294bb178236baa68f1d6cfa24"
 os = "windows"
 
     [[LibGit2.download]]
-    sha256 = "b40de0139b8c105697bd884b6c1d3f57b95901657132560b187533d4d5798e50"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.i686-w64-mingw32.tar.gz"
+    sha256 = "5674a9e56db0b4d5af7f3dd3f16670e2fcd6b53c1703b73991679b220e58593b"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.i686-w64-mingw32.tar.gz"
 [[LibGit2]]
 arch = "powerpc64le"
-git-tree-sha1 = "859f9bff5002b3fb3fe3f5bed24584339357da3b"
+git-tree-sha1 = "531566a7e6b3a7b4fc061291e11d92b919895223"
 libc = "glibc"
 os = "linux"
 
     [[LibGit2.download]]
-    sha256 = "fba4c8349c4b0d80d7a5e60b7a95634a9dba6e571aeb50ed9b8abf836f8f48d4"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "99bfe2310c546df9a51c6240183fb5ed7eec3b7e08701409c1677e635da2adb8"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.powerpc64le-linux-gnu.tar.gz"
 [[LibGit2]]
 arch = "riscv64"
-git-tree-sha1 = "0f7e1d31b69a5f2253620a1b6f185639b6e097b5"
+git-tree-sha1 = "28b81b023ce1dcb0324e2a8d28a2e8a56cb91fe9"
 libc = "glibc"
 os = "linux"
 
     [[LibGit2.download]]
-    sha256 = "50527bedae31e6f17453a48a424ac79d26d6f2b94d198eb5bc29224fb8877e55"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.riscv64-linux-gnu.tar.gz"
+    sha256 = "e28de52a033fa671648c29a62ba29f79368612980cecb9a19a233043e0aa08f4"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.riscv64-linux-gnu.tar.gz"
 [[LibGit2]]
 arch = "x86_64"
-git-tree-sha1 = "d5cd8119f892693331723ee70bc3b234e280e7cc"
+git-tree-sha1 = "211d4f5bf3eadc6fb66d5fb1123f06397592b178"
 os = "macos"
 
     [[LibGit2.download]]
-    sha256 = "8e4f37f448d2d22d9eb2bf605d42bf6ba2008c46195b76890d07995da7f7cd9e"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.x86_64-apple-darwin.tar.gz"
+    sha256 = "f47a9783a10e7dfced911218ef753fb0afa7a0c95e9252c0a3a1bbb7d75c2173"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.x86_64-apple-darwin.tar.gz"
 [[LibGit2]]
 arch = "x86_64"
-git-tree-sha1 = "eed694aafbff6e954cd5244eb387f1ede2bcb28f"
+git-tree-sha1 = "19d1b7fae82df1c7c502df139873992b3a4dce75"
 libc = "glibc"
 os = "linux"
 
     [[LibGit2.download]]
-    sha256 = "81cc6eaec946ce30eca22cb04c06ef2e49dff1c0aa2f557b2eb51d6463f18826"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.x86_64-linux-gnu.tar.gz"
+    sha256 = "3c1ef4561a16633ff83a914d8193d6801dc13dcad44da72533724b35f3f852ef"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.x86_64-linux-gnu.tar.gz"
 [[LibGit2]]
 arch = "x86_64"
-git-tree-sha1 = "93bf818f63fb885017ce1a23eed64bec0ac152ef"
+git-tree-sha1 = "8d0c6744874667f4bcfafba85cd2d2eefb96c955"
 libc = "glibc"
 os = "linux"
 sanitize = "memory"
 
     [[LibGit2.download]]
-    sha256 = "3554e3bac706153bca77e155b1f398cb80293216659df568000c76401d7068e0"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.x86_64-linux-gnu-sanitize+memory.tar.gz"
+    sha256 = "7dcc6ed318b2846af494d8079dc1620b7dbbcd2425ad59b1cbcc4b3ed2bacc58"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.x86_64-linux-gnu-sanitize+memory.tar.gz"
 [[LibGit2]]
 arch = "x86_64"
-git-tree-sha1 = "8369bbc8e7f51ac4aeab76a7459617c807f6bece"
+git-tree-sha1 = "c45c74810d095896c3caf69aa2956d1149473fdb"
 libc = "musl"
 os = "linux"
 
     [[LibGit2.download]]
-    sha256 = "c121e777c7531ee5bb9157df4078c4f8538068f079970ad20738886282da97d2"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.x86_64-linux-musl.tar.gz"
+    sha256 = "10a9735e0e4b50995ab2326661045d2cbe3cfe0236d0e1e0083ffb1c435b2684"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.x86_64-linux-musl.tar.gz"
 [[LibGit2]]
 arch = "x86_64"
-git-tree-sha1 = "38fbd8caeceaa601a50cc690f59b024778095c0e"
+git-tree-sha1 = "af5f3256f162890c49f27f6e9dda5b05a983739d"
 os = "freebsd"
 
     [[LibGit2.download]]
-    sha256 = "4e1a754fd64dad5358733585ea2dcab0937ef493b088e242dbb66192a3d8e794"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "46bdde61751e8bd4a121515dd9192bf89c43c48f3602dfae3b3f437480ef45a6"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.x86_64-unknown-freebsd.tar.gz"
 [[LibGit2]]
 arch = "x86_64"
-git-tree-sha1 = "c3698793f15d55523fd66c59eef60ef92ebb6d75"
+git-tree-sha1 = "92f3947cf75eb229b6e178ae5f9bea73b470cd43"
 os = "windows"
 
     [[LibGit2.download]]
-    sha256 = "2af94f8bae98c9704876ee1f55d01f8a1a14146b9be45a57eb10d41c214c6f82"
-    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.3+0/LibGit2.v1.9.3.x86_64-w64-mingw32.tar.gz"
+    sha256 = "78b57b0bdfae042edec4919e65eb66606c81fc8229b4f5f994b5b930df354116"
+    url = "https://github.com/JuliaBinaryWrappers/LibGit2_jll.jl/releases/download/LibGit2-v1.9.4+0/LibGit2.v1.9.4.x86_64-w64-mingw32.tar.gz"

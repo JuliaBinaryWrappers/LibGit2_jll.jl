@@ -10,7 +10,7 @@ function __init__()
     JLLWrappers.@generate_init_header(LibSSH2_jll, PCRE2_jll, Zlib_jll)
     JLLWrappers.@init_library_product(
         libgit2,
-        "lib/libgit2.1.9.7.dylib",
+        "lib/libgit2.1.9.8.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
